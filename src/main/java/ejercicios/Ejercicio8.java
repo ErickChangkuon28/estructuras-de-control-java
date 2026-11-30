@@ -1,5 +1,5 @@
 /**
- * @author Sizalima Sanmartin Ricardo Esteban
+ * @author Erick Georwin Changkuon Ochoa
  */
 package ejercicios;
 
